@@ -2,54 +2,22 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Ultra Fall</title>
+  <title>Decades in the Mix</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <!-- Auto-updating icon from @UltraFallDemo -->
   <link rel="icon" href="https://unavatar.io/x/Ultrafalldemo">
   <link rel="apple-touch-icon" href="https://unavatar.io/x/Ultrafalldemo">
 
-  <style>
-    body {
-      font-family: 'Arial', sans-serif;
-      text-align: center;
-      background-color: #fff;
-      color: #000;
-      margin: 0;
-      padding: 2rem;
-    }
-
-    h1 {
-      font-size: 2.5rem;
-      margin-bottom: 3rem;
-    }
-
-    .latest {
-      font-weight: bold;
-      margin-bottom: 1rem;
-    }
-
-    .entry {
-      margin-bottom: 2rem;
-    }
-
-    .entry p {
-      margin: 0.5rem 0;
-      font-size: 1.1rem;
-    }
-
-    .divider {
-      width: 50%;
-      height: 2px;
-      background-color: black;
-      margin: 1rem auto 2rem auto;
-    }
-  </style>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+<div id="wallpaper" aria-hidden="true"></div><button id="settings-open" aria-label="Open settings">⚙ Settings</button>
+<dialog id="settings"><div class="dialog-head"><h2>Settings</h2><button id="close" aria-label="Close settings">✕</button></div><label for="theme">Appearance</label><select id="theme"><option value="system">System</option><option value="light">Light</option><option value="dark">Dark</option></select><label for="background">Background</label><select id="background"><option value="default">Default</option><option value="image">Custom image</option></select><label for="image">Choose an image</label><input id="image" type="file" accept="image/*"><p id="status" role="status"></p><button id="reset">Reset preferences</button></dialog><main>
 
-  <h1>Ultra - Fall (demo)</h1>
-  <div class="latest">Latest intry</div>
+  <h1>Decades in the Mix</h1>
+  <div class="latest">Latest entry</div>
 <div class="entry">
   <p>Dec 28, 2026 at 6:54 PM</p>
   <p>On The Air which was later replaced by White Winds by Paul Johnson (Rip) although the intro is missing due to vinyl arriving damaged hopefully one day we get the full track go listen to <a href="https://youtu.be/98YruNwhi9M" target="_blank">On The Air</a> Now!.</p>
@@ -457,5 +425,6 @@ Like look at the time of this post and yes I asked to be taken in early NOPE :/ 
     <p>initial release</p>
   </div>
 
+</main>
 </body>
 </html>
